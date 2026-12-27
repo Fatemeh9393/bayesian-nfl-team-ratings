@@ -1,0 +1,78 @@
+{
+  "data_quality": {
+    "input_records": 284,
+    "regular_season_games": 272,
+    "postseason_excluded": 12,
+    "corrected_week_labels": 3,
+    "teams": 32,
+    "games_per_team": 17,
+    "ties": 0
+  },
+  "data_sha256": "603969a1692fee7876fa0e0d6f862381da38ad3d49d34796a68e5038192d7816",
+  "initial_training_games": 179,
+  "evaluation_games": 93,
+  "evaluation_weeks": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "metrics": [
+    {
+      "model": "Home-only baseline",
+      "mae": 11.165199544666002,
+      "rmse": 14.313559982199388,
+      "winner_accuracy": 0.5698924731182796,
+      "brier": 0.24908628058396207,
+      "log_loss": 0.6913198813931076,
+      "roc_auc": 0.40047169811320754
+    },
+    {
+      "model": "Average differential",
+      "mae": 9.819136739775436,
+      "rmse": 12.321801377250841,
+      "winner_accuracy": 0.7311827956989247,
+      "brier": 0.1827735059263545,
+      "log_loss": 0.5479927412345289,
+      "roc_auc": 0.8094339622641509
+    },
+    {
+      "model": "Bayesian ratings",
+      "mae": 9.991154515997753,
+      "rmse": 12.8641070763464,
+      "winner_accuracy": 0.7634408602150538,
+      "brier": 0.20946465692269822,
+      "log_loss": 0.60954785643629,
+      "roc_auc": 0.8004716981132075
+    }
+  ],
+  "predictive_interval_checks": {
+    "coverage_80": 0.8172043010752689,
+    "coverage_95": 0.946236559139785,
+    "mean_width_80": 34.53420996946076,
+    "mean_width_95": 52.948051652034785
+  },
+  "final_home_advantage": {
+    "mean": 1.8530135022568204,
+    "lower95": 0.3444230032343971,
+    "upper95": 3.3616040012792436
+  },
+  "prior": {
+    "home_mean": 2.0,
+    "home_sd": 3.0,
+    "team_coordinate_sd": 3.0,
+    "noise_sd": 14.5,
+    "inverse_gamma_shape": 3.0
+  },
+  "final_ratings_use_all_regular_season_games": true,
+  "software": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit_learn": "1.8.0",
+    "matplotlib": "3.10.8"
+  }
+}

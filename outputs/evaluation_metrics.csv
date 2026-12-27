@@ -1,0 +1,4 @@
+model,mae,rmse,winner_accuracy,brier,log_loss,roc_auc
+Home-only baseline,11.165200,14.313560,0.569892,0.249086,0.691320,0.400472
+Average differential,9.819137,12.321801,0.731183,0.182774,0.547993,0.809434
+Bayesian ratings,9.991155,12.864107,0.763441,0.209465,0.609548,0.800472

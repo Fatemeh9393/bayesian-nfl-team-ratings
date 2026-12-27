@@ -1,0 +1,33 @@
+team,rating,lower95,upper95
+Detroit Lions,5.550112,1.546181,9.554043
+Baltimore Ravens,4.033125,0.029195,8.037056
+Buffalo Bills,3.727619,-0.276312,7.731549
+Philadelphia Eagles,3.631085,-0.372511,7.634681
+Green Bay Packers,3.131099,-0.872832,7.135030
+Denver Broncos,2.790564,-1.213032,6.794160
+Tampa Bay Buccaneers,2.788735,-1.215196,6.792666
+Minnesota Vikings,2.440897,-1.563034,6.444827
+Los Angeles Chargers,2.402863,-1.600733,6.406458
+Washington Commanders,1.976025,-2.027571,5.979621
+Kansas City Chiefs,1.643943,-2.359653,5.647539
+Pittsburgh Steelers,0.886099,-3.117832,4.890030
+Cincinnati Bengals,0.824292,-3.179638,4.828223
+Arizona Cardinals,0.608217,-3.395379,4.611813
+Seattle Seahawks,0.249048,-3.754548,4.252643
+Houston Texans,-0.074789,-4.078385,3.928807
+Los Angeles Rams,-0.348433,-4.352029,3.655163
+Miami Dolphins,-0.783246,-4.787177,3.220685
+Atlanta Falcons,-0.895222,-4.899153,3.108709
+San Francisco 49ers,-0.950678,-4.954274,3.052918
+Indianapolis Colts,-1.317471,-5.321067,2.686125
+Chicago Bears,-1.335228,-5.339159,2.668703
+New Orleans Saints,-1.624652,-5.628583,2.379279
+New York Jets,-1.657264,-5.661195,2.346667
+Dallas Cowboys,-2.821101,-6.824697,1.182495
+Las Vegas Raiders,-2.883088,-6.886684,1.120508
+Jacksonville Jaguars,-2.936236,-6.939832,1.067360
+New England Patriots,-3.220623,-7.224554,0.783307
+New York Giants,-3.462070,-7.465666,0.541526
+Tennessee Titans,-3.536757,-7.540353,0.466839
+Cleveland Browns,-4.106078,-8.110009,-0.102147
+Carolina Panthers,-4.730786,-8.734717,-0.726855

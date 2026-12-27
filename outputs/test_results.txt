@@ -1,0 +1,12 @@
+test_design_swap (test_analysis.RatingTests.test_design_swap) ... ok
+test_identifiable_ratings (test_analysis.RatingTests.test_identifiable_ratings) ... ok
+test_no_future_rows_change_earlier_forecast (test_analysis.RatingTests.test_no_future_rows_change_earlier_forecast) ... ok
+test_posterior_direction (test_analysis.RatingTests.test_posterior_direction) ... ok
+test_predictive_probabilities_and_intervals (test_analysis.RatingTests.test_predictive_probabilities_and_intervals) ... ok
+test_regular_season_when_csv_available (test_analysis.RatingTests.test_regular_season_when_csv_available) ... ok
+test_team_basis (test_analysis.RatingTests.test_team_basis) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.207s
+
+OK
